@@ -1,0 +1,63 @@
+{
+  "heroItems": [
+    { "coin": "xyz:KR200", "name": "코스피200 야간·24H", "unit": "pt", "dec": 2 },
+    { "coin": "xyz:XYZ100", "name": "나스닥100 선물 (24H)", "unit": "pt", "dec": 2 }
+  ],
+  "sections": [
+    {
+      "id": "kr",
+      "btnLabel": "한국 야간·관련",
+      "title": "한국 야간·관련 (Korea 24H)",
+      "items": [
+        { "coin": "xyz:KR200", "name": "코스피200 (24H)", "unit": "pt", "dec": 2 },
+        { "coin": "xyz:SMSN", "name": "삼성전자", "unit": "krw_from_usd", "dec": 0 },
+        { "coin": "xyz:SKHX", "name": "SK하이닉스", "unit": "krw_from_usd", "dec": 0 },
+        { "coin": "xyz:HYUNDAI", "name": "현대차", "unit": "krw_from_usd", "dec": 0 },
+        { "coin": "xyz:EWY", "name": "MSCI 한국 ETF (EWY)", "unit": "$", "dec": 2 }
+      ]
+    },
+    {
+      "id": "us",
+      "btnLabel": "미국 지수·선물",
+      "title": "글로벌 지수·선물 (Indices)",
+      "items": [
+        { "coin": "xyz:XYZ100", "name": "나스닥100 선물", "unit": "pt", "dec": 2 },
+        { "coin": "xyz:SP500", "name": "S&P 500 선물", "unit": "pt", "dec": 2 },
+        { "coin": "xyz:SMH", "name": "미국 반도체 (SMH)", "unit": "$", "dec": 2 },
+        { "coin": "xyz:SOXL", "name": "반도체 3배 (SOXL)", "unit": "$", "dec": 2 },
+        { "coin": "xyz:JP225", "name": "닛케이225 (JP225)", "unit": "pt", "dec": 1 }
+      ]
+    },
+    {
+      "id": "macro",
+      "btnLabel": "환율·원자재·코인",
+      "title": "환율·원자재·채권·코인 (Macro)",
+      "items": [
+        { "coin": "BTC", "name": "비트코인 (BTC)", "unit": "$", "dec": 0 },
+        { "coin": "xyz:KRW", "name": "원/달러 환율", "unit": "원", "dec": 2, "noChart": true },
+        { "coin": "xyz:JPY", "name": "엔/달러 환율", "unit": "¥", "dec": 2 },
+        { "coin": "xyz:GOLD", "name": "국제 금 (Gold)", "unit": "$", "dec": 2 },
+        { "coin": "xyz:SILVER", "name": "국제 은 (Silver)", "unit": "$", "dec": 2 },
+        { "coin": "xyz:CL", "name": "WTI 원유", "unit": "$", "dec": 2 },
+        { "coin": "xyz:COPPER", "name": "구리 (Copper)", "unit": "$", "dec": 3 },
+        { "coin": "xyz:TLT", "name": "미국채 20년+ (TLT)", "unit": "$", "dec": 2 }
+      ]
+    },
+    {
+      "id": "semi",
+      "btnLabel": "M7 + AI 반도체",
+      "title": "M7 + AI 반도체 (US Tech)",
+      "items": [
+        { "coin": "xyz:NVDA", "name": "엔비디아 (NVDA)", "unit": "$", "dec": 2 },
+        { "coin": "xyz:MU", "name": "마이크론 (MU)", "unit": "$", "dec": 2 },
+        { "coin": "xyz:AMD", "name": "AMD", "unit": "$", "dec": 2 },
+        { "coin": "xyz:TSM", "name": "TSMC", "unit": "$", "dec": 2 },
+        { "coin": "xyz:TSLA", "name": "테슬라 (TSLA)", "unit": "$", "dec": 2 },
+        { "coin": "xyz:AAPL", "name": "애플 (AAPL)", "unit": "$", "dec": 2 },
+        { "coin": "xyz:MSFT", "name": "마이크로소프트 (MSFT)", "unit": "$", "dec": 2 },
+        { "coin": "xyz:META", "name": "메타 (META)", "unit": "$", "dec": 2 }
+      ]
+    }
+  ],
+  "closeMap": {}
+}
