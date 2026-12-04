@@ -49,15 +49,49 @@
       "title": "M7 + AI 반도체 (US Tech)",
       "items": [
         { "coin": "xyz:NVDA", "name": "엔비디아 (NVDA)", "unit": "$", "dec": 2 },
+        { "coin": "xyz:AVGO", "name": "브로드컴 (AVGO)", "unit": "$", "dec": 2 },
         { "coin": "xyz:MU", "name": "마이크론 (MU)", "unit": "$", "dec": 2 },
         { "coin": "xyz:AMD", "name": "AMD", "unit": "$", "dec": 2 },
         { "coin": "xyz:TSM", "name": "TSMC", "unit": "$", "dec": 2 },
+        { "coin": "xyz:INTC", "name": "인텔 (INTC)", "unit": "$", "dec": 2 },
+        { "coin": "xyz:SNDK", "name": "샌디스크 (SNDK)", "unit": "$", "dec": 2 },
+        { "coin": "xyz:CRWV", "name": "코어위브 (CRWV)", "unit": "$", "dec": 2 },
+        { "coin": "xyz:ANT", "name": "앤트로픽 (ANT)", "unit": "$", "dec": 2 },
+        { "coin": "xyz:SPCX", "name": "스페이스X (SPCX)", "unit": "$", "dec": 2 },
         { "coin": "xyz:TSLA", "name": "테슬라 (TSLA)", "unit": "$", "dec": 2 },
         { "coin": "xyz:AAPL", "name": "애플 (AAPL)", "unit": "$", "dec": 2 },
         { "coin": "xyz:MSFT", "name": "마이크로소프트 (MSFT)", "unit": "$", "dec": 2 },
         { "coin": "xyz:META", "name": "메타 (META)", "unit": "$", "dec": 2 }
       ]
+    },
+    {
+      "id": "ustheme",
+      "btnLabel": "미국 테마",
+      "title": "미국 테마 (전력·원전·우주·광통신·AI)",
+      "items": [
+        { "coin": "xyz:ORCL", "name": "오라클 (ORCL)", "unit": "$", "dec": 2 },
+        { "coin": "xyz:BE", "name": "블룸에너지 (BE)", "unit": "$", "dec": 2 },
+        { "coin": "xyz:GEV", "name": "GE버노바 (GEV)", "unit": "$", "dec": 2 },
+        { "coin": "xyz:URNM", "name": "우라늄·원전 (URNM)", "unit": "$", "dec": 2 },
+        { "coin": "xyz:RKLB", "name": "로켓랩 (RKLB)", "unit": "$", "dec": 2 },
+        { "coin": "xyz:PLTR", "name": "팔란티어 (PLTR)", "unit": "$", "dec": 2 },
+        { "coin": "xyz:LITE", "name": "루멘텀 광통신 (LITE)", "unit": "$", "dec": 2 }
+      ]
     }
   ],
-  "closeMap": {}
+  "closeMap": {
+    "xyz:AVGO": { "tz": "et", "closeH": 16, "closeM": 0, "label": "미장 종가(16:00 ET)" },
+    "xyz:INTC": { "tz": "et", "closeH": 16, "closeM": 0, "label": "미장 종가(16:00 ET)" },
+    "xyz:SNDK": { "tz": "et", "closeH": 16, "closeM": 0, "label": "미장 종가(16:00 ET)" },
+    "xyz:CRWV": { "tz": "et", "closeH": 16, "closeM": 0, "label": "미장 종가(16:00 ET)" },
+    "xyz:ANT": { "tz": "et", "closeH": 16, "closeM": 0, "label": "미장 종가(16:00 ET)" },
+    "xyz:SPCX": { "tz": "et", "closeH": 16, "closeM": 0, "label": "미장 종가(16:00 ET)" },
+    "xyz:ORCL": { "tz": "et", "closeH": 16, "closeM": 0, "label": "미장 종가(16:00 ET)" },
+    "xyz:BE": { "tz": "et", "closeH": 16, "closeM": 0, "label": "미장 종가(16:00 ET)" },
+    "xyz:GEV": { "tz": "et", "closeH": 16, "closeM": 0, "label": "미장 종가(16:00 ET)" },
+    "xyz:URNM": { "tz": "et", "closeH": 16, "closeM": 0, "label": "미장 종가(16:00 ET)" },
+    "xyz:RKLB": { "tz": "et", "closeH": 16, "closeM": 0, "label": "미장 종가(16:00 ET)" },
+    "xyz:PLTR": { "tz": "et", "closeH": 16, "closeM": 0, "label": "미장 종가(16:00 ET)" },
+    "xyz:LITE": { "tz": "et", "closeH": 16, "closeM": 0, "label": "미장 종가(16:00 ET)" }
+  }
 }
