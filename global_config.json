@@ -75,6 +75,7 @@
         { "coin": "xyz:URNM", "name": "우라늄·원전 (URNM)", "unit": "$", "dec": 2 },
         { "coin": "xyz:RKLB", "name": "로켓랩 (RKLB)", "unit": "$", "dec": 2 },
         { "coin": "xyz:PLTR", "name": "팔란티어 (PLTR)", "unit": "$", "dec": 2 },
+        { "coin": "xyz:PLTR", "name": "아이온큐 (IONQ)", "unit": "$", "dec": 2 },
         { "coin": "xyz:LITE", "name": "루멘텀 광통신 (LITE)", "unit": "$", "dec": 2 }
       ]
     }
