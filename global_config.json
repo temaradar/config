@@ -67,7 +67,7 @@
     {
       "id": "ustheme",
       "btnLabel": "미국 테마",
-      "title": "미국 테마 (전력·원전·우주·광통신·AI)",
+      "title": "미국 테마 (전력·원전·우주·광통신·양자·AI)",
       "items": [
         { "coin": "xyz:ORCL", "name": "오라클 (ORCL)", "unit": "$", "dec": 2 },
         { "coin": "xyz:BE", "name": "블룸에너지 (BE)", "unit": "$", "dec": 2 },
@@ -75,7 +75,8 @@
         { "coin": "xyz:URNM", "name": "우라늄·원전 (URNM)", "unit": "$", "dec": 2 },
         { "coin": "xyz:RKLB", "name": "로켓랩 (RKLB)", "unit": "$", "dec": 2 },
         { "coin": "xyz:PLTR", "name": "팔란티어 (PLTR)", "unit": "$", "dec": 2 },
-        { "coin": "xyz:LITE", "name": "루멘텀 광통신 (LITE)", "unit": "$", "dec": 2 }
+        { "coin": "xyz:LITE", "name": "루멘텀 광통신 (LITE)", "unit": "$", "dec": 2 },
+        { "coin": "io:IONQ", "name": "아이온큐 (IONQ)", "unit": "$", "dec": 2 }
       ]
     }
   ],
@@ -92,6 +93,7 @@
     "xyz:URNM": { "tz": "et", "closeH": 16, "closeM": 0, "label": "미장 종가(16:00 ET)" },
     "xyz:RKLB": { "tz": "et", "closeH": 16, "closeM": 0, "label": "미장 종가(16:00 ET)" },
     "xyz:PLTR": { "tz": "et", "closeH": 16, "closeM": 0, "label": "미장 종가(16:00 ET)" },
-    "xyz:LITE": { "tz": "et", "closeH": 16, "closeM": 0, "label": "미장 종가(16:00 ET)" }
+    "xyz:LITE": { "tz": "et", "closeH": 16, "closeM": 0, "label": "미장 종가(16:00 ET)" },
+    "io:IONQ": { "tz": "et", "closeH": 16, "closeM": 0, "label": "미장 종가(16:00 ET)" }
   }
 }
