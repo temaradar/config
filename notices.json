@@ -1,9 +1,9 @@
 {
   "latestVersion": "1.0.1",
   "minSupportedVersion": "1.0.0",
-  "forceUpdate": false,
+  "forceUpdate": true,
   "releaseNotes": "• 환불 신청 및 신청일 자동 만료 단축 적용\n• 실시간 조회순위 · 테마 흐름 권한 동기화\n• 선택/강제 업데이트 안내 모달 추가",
-  "downloadUrl": "https://github.com/temaradar/config/releases/download/v1.0.0/TemaRadar_1.0.0_x64-setup.exe",
+  "downloadUrl": "https://github.com/temaradar/config/releases/download/v1.0.1/TemaRadar_1.0.1_x64-setup.exe",
   "company": {
     "brand": "테마레이더 (TemaRadar)",
     "tagline": "당신의 투자 파트너\n돈의 흐름을 읽고, 시장의 주도주를 포착하다.\n실시간 수급 분석 · 주도주 탐색 · 시장 흐름 분석",
